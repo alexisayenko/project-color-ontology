@@ -7,6 +7,14 @@
   --rule-soft: rgba(0, 0, 0, 0.12);
   --max: 980px;
   --map-land: #e2dac6;
+
+  /* The webfonts arrive non-blocking, so these stacks do the first paint.
+     Fallbacks are ordered by metric closeness to Inter / Spectral so the
+     webfont upgrade reflows as little as possible. */
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", "Noto Sans", system-ui, Arial, sans-serif;
+  --font-serif: "Spectral", "Iowan Old Style", "Palatino Linotype", Palatino,
+    "Book Antiqua", Georgia, "Noto Serif", "Times New Roman", serif;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -29,7 +37,7 @@ html, body {
   padding: 0;
   background: var(--bg);
   color: var(--fg);
-  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  font-family: var(--font-sans);
   font-size: 110%;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
@@ -61,7 +69,7 @@ a:hover { text-decoration: underline; }
 .masthead { margin-bottom: 28px; }
 
 .name {
-  font-family: "Spectral", Georgia, serif;
+  font-family: var(--font-serif);
   font-size: 4.1rem;
   line-height: 0.92;
   font-weight: 500;
@@ -86,14 +94,14 @@ a:hover { text-decoration: underline; }
 main { flex: 1; }
 
 main h1 {
-  font-family: "Spectral", Georgia, serif;
+  font-family: var(--font-serif);
   font-weight: 500;
   letter-spacing: -0.01em;
   margin: 0 0 1rem;
 }
 
 main h2 {
-  font-family: "Spectral", Georgia, serif;
+  font-family: var(--font-serif);
   font-size: 1.35rem;
   font-weight: 500;
   letter-spacing: -0.01em;

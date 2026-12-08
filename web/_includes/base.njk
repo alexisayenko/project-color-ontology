@@ -6,7 +6,13 @@
     <title>{% if page.url == "/" %}{{ title }}{% else %}{{ title }} — Colour Ontology{% endif %}</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+    {#- Webfonts load non-blocking: if fonts.googleapis.com is slow or blocked
+        (ad blocker, DNS sinkhole, VPN) the page still paints in the local
+        fallback stack from style.css instead of staying white. #}
+    <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript>
+      <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+    </noscript>
     <link rel="stylesheet" href="/assets/style.css?v={{ buildId }}" />
     {%- if app %}
     <link rel="stylesheet" href="/assets/learn/learn.css?v={{ buildId }}" />
