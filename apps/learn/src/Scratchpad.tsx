@@ -720,6 +720,49 @@ export default function Scratchpad() {
             </div>
           </section>
 
+          {/* Color Wheel — More References */}
+          <section className="bg-white dark:bg-stone-900 rounded-2xl border border-stone-200 dark:border-stone-700 p-6">
+            <h3 className="text-lg font-semibold text-stone-800 dark:text-stone-100 mb-2">Color Wheel — More References</h3>
+            <div className="text-sm text-stone-600 dark:text-stone-300 leading-relaxed">
+              <a href="https://www.inspiredspaces.com.au/the-history-and-theory-of-colour/" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline block">
+                Inspired Spaces: The History and Theory of Colour →
+              </a>
+              <a href="https://medium.com/design-bootcamp/a-guide-to-color-wheels-understanding-the-nuances-and-key-terms-2939f92c53e4" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline block">
+                Medium: A Guide to Color Wheels — Nuances and Key Terms →
+              </a>
+              <a href="https://artsuppliesaustralia.com.au/products/colour-wheels" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline block">
+                Art Supplies Australia: Colour Wheels →
+              </a>
+              <a href="https://www.dreams.co.uk/inspire/colour-wheel" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline block">
+                Dreams: Colour Wheel →
+              </a>
+              <a href="https://thequiltshow.com/quiltipedia/what-is-a-color-wheel" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline block">
+                The Quilt Show: What Is a Color Wheel? →
+              </a>
+              <a href="https://www.vecteezy.com/vector-art/11168575-color-wheel-vector-vector-illustration" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline block">
+                Vecteezy: Color Wheel Vector (11168575) →
+              </a>
+              <a href="https://www.vecteezy.com/vector-art/11171148-color-wheel-vector-vector-illustration" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline block">
+                Vecteezy: Color Wheel Vector (11171148) →
+              </a>
+              <a href="https://www.wordlayouts.com/template/hues-tints-schemes-color-wheel-chart/" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline block">
+                WordLayouts: Hues, Tints, Schemes Color Wheel Chart →
+              </a>
+              <a href="https://www.vecteezy.com/vector-art/17083250-different-color-circle-palette-combination-set-vector" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline block">
+                Vecteezy: Different Color Circle Palette Combination Set (17083250) →
+              </a>
+              <a href="https://www.wordlayouts.com/template/cmyk-rgb-color-wheel-chart/" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline block">
+                WordLayouts: CMYK RGB Color Wheel Chart →
+              </a>
+              <a href="https://hookagency.com/blog/color-wheel/" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline block">
+                Hook Agency: Color Wheel →
+              </a>
+              <a href="https://htmlcolorcodes.com/color-wheel/" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline block">
+                HTML Color Codes: Color Wheel →
+              </a>
+            </div>
+          </section>
+
         </div>
       </div>
     </div>
